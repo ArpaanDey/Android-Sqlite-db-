@@ -47,7 +47,6 @@ public class MainActivity extends AppCompatActivity {
        Modeldb model=new Modeldb();
        model.id=1;
        model.phone_number="0000000000";
-
        mydbHelper.updatedata(model);
 
 
